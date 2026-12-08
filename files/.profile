@@ -6,7 +6,7 @@
 #{{{
 
 export TERMINAL="st"
-export TERM="st-256color" #"xterm-256color"
+[ -z "$TMUX" ] && export TERM="st-256color" #"xterm-256color"
 
 export EDITOR="nvim"
 export VISUAL="nvim"
